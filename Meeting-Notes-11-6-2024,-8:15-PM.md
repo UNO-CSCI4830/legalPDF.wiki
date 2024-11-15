@@ -1,4 +1,12 @@
-* Mark, Dio, and John were present. Jayaun was unable to attend, so he gave an update via Discord 
+* Mark, Dio, and John were present. Jayaun was unable to attend, so he gave an update via Discord
+* Reviewed notes from 10/23 meeting
+* An agenda was created before the meeting
+* Present notes from previous meeting
+* Team members update on progress
+* Update burndown chart
+* Expections for coming week
+* Review project backlog
+* Review sprint backlog
 * Discussion on making extension display more compatible
 * Jayaun updated his code to allow text editing on all pages
 * Team walked John through installation in order to update the Readme.md file
