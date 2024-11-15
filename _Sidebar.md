@@ -1,5 +1,7 @@
 # **legalPDF Wiki Menu**
 
+[Wiki Home](https://github.com/UNO-CSCI4830/legalPDF/wiki)
+
 ### **Meeting Notes**
 
 [11-6-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-Notes-11-6-2024,-8:15-PM)
