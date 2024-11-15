@@ -18,3 +18,5 @@
 * Dio will be responsible for modifying the dashboard and ensuring it displays properly
 * Jayaun will update the javascript on his editing page
 * Meeting adjourned at 8:48PM
+
+*Scribe - John Wischmeier
