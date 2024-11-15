@@ -1,5 +1,5 @@
 * Mark, Dio, and John were present. Jayaun was unable to attend, so he gave an update via Discord
-* Reviewed notes from 10/23 meeting
+* Reviewed notes from 10/30 meeting
 * An agenda was created before the meeting
 * Present notes from previous meeting
 * Team members update on progress
