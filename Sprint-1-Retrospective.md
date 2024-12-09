@@ -10,4 +10,4 @@
 * He initially had trouble getting around GitHub, but quickly picked it up.
 * He plans to assist more with coding work, build the readme.md and installation.md, and update the wiki to be more substantial.
 
-* Scribe-John Wischmeier
+* Scribe John Wischmeier
