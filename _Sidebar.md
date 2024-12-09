@@ -4,11 +4,11 @@
 
 ### **Meeting Notes**
 
-[12-4-2024, 8:15 PM]
+[12-4-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-Notes-12-4-2024,-8:15-PM)
 
-[11-20-2024, 8:15 PM]
+[11-20-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-Notes-11-20-2024,-8:15-PM)
 
-[11-14-2024, 8:15 PM]
+[11-14-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-Notes-11-14-2024,-8:15-PM)
 
 [11-6-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-Notes-11-6-2024,-8:15-PM)
 
@@ -36,6 +36,6 @@
 
 ### **Sprint Retrospectives**
 
-[Sprint 1 Retrospective]
+[Sprint 1 Retrospective](https://github.com/UNO-CSCI4830/legalPDF/wiki/Sprint-1-Retrospective)
 
-[Sprint 2 Retrospective]
+[Sprint 2 Retrospective](https://github.com/UNO-CSCI4830/legalPDF/wiki/Sprint-2-Retrospective)
