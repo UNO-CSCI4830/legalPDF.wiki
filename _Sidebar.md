@@ -4,6 +4,12 @@
 
 ### **Meeting Notes**
 
+[12-4-2024, 8:15 PM]
+
+[11-20-2024, 8:15 PM]
+
+[11-14-2024, 8:15 PM]
+
 [11-6-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-Notes-11-6-2024,-8:15-PM)
 
 [10-30-2024, 8:15 PM](https://github.com/UNO-CSCI4830/legalPDF/wiki/Meeting-notes-10-30-2024,-8:15-PM)
