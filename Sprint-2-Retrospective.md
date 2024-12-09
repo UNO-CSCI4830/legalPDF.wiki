@@ -14,4 +14,4 @@
 * He ran into some challenges publishing the backlog updates promptly.
 * He plans to assist further with coding and keeping the backlogs up-to-date.
 
-* Scribe-John Wischmeier
+* Scribe John Wischmeier
