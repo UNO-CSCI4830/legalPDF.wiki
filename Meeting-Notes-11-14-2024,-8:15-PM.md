@@ -4,4 +4,5 @@
 * Professor Meeting: Scheduling and discussing the upcoming meeting with the professor
 * Code Review Assignment: Details and individual responsibility clarification
 * Upcoming Project Assignment: Discussion of main project
+* Meeting concluded at 8:53 PM
 * Scribe-John Wischmeier
