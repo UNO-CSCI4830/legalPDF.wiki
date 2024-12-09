@@ -1,1 +1,7 @@
+* UI Updates: Resizing windows in the application
+* Wiki Updates: Adding a menu and links to the project wiki
+* Project Backlog: Reviewing and updating the project backlog
+* Professor Meeting: Scheduling and discussing the upcoming meeting with the professor
+* Code Review Assignment: Details and individual responsibility clarification
+* Upcoming Project Assignment: Discussion of main project
 * Scribe-John Wischmeier
