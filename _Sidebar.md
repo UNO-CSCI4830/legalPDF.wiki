@@ -1,6 +1,6 @@
 # **legalPDF Wiki Menu**
 
-[Wiki Home](https://github.com/UNO-CSCI4830/legalPDF/wiki)
+## [Wiki Home](https://github.com/UNO-CSCI4830/legalPDF/wiki)
 
 ### **Meeting Notes**
 
