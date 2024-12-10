@@ -1,4 +1,5 @@
 * Finish Chrome extension functionality
-* Licensing
-* Watermark
-* This backlog is up for discussion at this moment
+* Implement GUI
+* Improve GUI/visual look
+* Continue working on text features
+* Converting what was HTML to primarily JavaScript
