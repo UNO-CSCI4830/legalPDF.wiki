@@ -1,3 +1,4 @@
+All team members were present
 * Project deadlines and holiday considerations
 * Project assignment breakdown
 * Code branch management
