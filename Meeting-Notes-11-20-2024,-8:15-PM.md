@@ -10,4 +10,4 @@
 * Licensing and library use
 * Unit testing framework decision
 * Meeting concluded at 8:59 PM
-* Scribe-John Wischmeier
+* Scribe John Wischmeier
