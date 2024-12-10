@@ -11,10 +11,10 @@
 * Add ability to split pdf documents – new 9/25/2024
 * Update system to work with more than two pdf documents – new 9/25/2024
 * Select which pages of each PDF to merge or split. – new 9/25/2024
-* Reorder pages. – new 9/25/2024 - completed
+* Reorder pages. - completed
 * Rotate pages – new 10/9/2024 - cancelled due to time
 * Add watermark – new 10/9/2024 - cancelled due to time
 * Add licensing module – new 9/25/2024 - cancelled due to time
-* Improve UX – new 9/25/2024 - completed
+* Improve UX - completed
 * Make portable – new 9/25/2024 - cancelled due to time
 * Digital signatures – new 9/25/2024 - cancelled due to time
